@@ -1,0 +1,12 @@
+{
+  "identifier": "com.relivnd.bookmark-manager",
+  "name": "Bookmark Manager",
+  "content_type": "SN|Component",
+  "area": "editor-editor",
+  "file_type": "json",
+  "version": "0.1.0",
+  "description": "Store bookmarks in Standard Notes and organize them with folders, tags, favorites and comments.",
+  "publisher": "relivnd",
+  "url": "https://eu-central-2.ch/sn-plugins/com.relivnd.bookmark-manager/dist/index.html",
+  "latest_url": "https://eu-central-2.ch/sn-plugins/com.relivnd.bookmark-manager.json"
+}
